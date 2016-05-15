@@ -1,2 +1,2 @@
-* Implement pyuvc for white  balance control, auto exposure and gain 
-* Code for panoramic displays
+* Implement pyuvc into camera control code for white balance control, auto exposure and gain 
+* Script or workflow for using Hugin to create image spheres
